@@ -1,0 +1,4 @@
+github "Alamofire/Alamofire" "5.11.1"
+github "ReactiveX/RxSwift" "6.10.0"
+github "SnapKit/SnapKit" "5.7.1"
+github "onevcat/Kingfisher" "7.12.0"

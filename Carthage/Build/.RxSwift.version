@@ -1,0 +1,35 @@
+{
+  "commitish" : "6.10.0",
+  "iOS" : [
+    {
+      "hash" : "ca21a6cb978ee71f17ffc0e2ce6e0cdd6c29122eac60120735f02ef063fc7246",
+      "linking" : "dynamic",
+      "swiftToolchainVersion" : "6.2.4 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)",
+      "name" : "RxBlocking"
+    },
+    {
+      "hash" : "7584620ddfb5031f48dd87a21c02a3debcbc15a9c2d693d247ee63b66f3269f7",
+      "linking" : "dynamic",
+      "swiftToolchainVersion" : "6.2.4 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)",
+      "name" : "RxCocoa"
+    },
+    {
+      "hash" : "805f9365e333d756ca7fc29e1cf94edc163104e4f4aa311cbe8cdfd030b1618b",
+      "linking" : "dynamic",
+      "swiftToolchainVersion" : "6.2.4 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)",
+      "name" : "RxRelay"
+    },
+    {
+      "hash" : "0082ad7257e5fc91c5b0086df230adf270b63a722b453820ad03e6d280b58d3a",
+      "linking" : "dynamic",
+      "swiftToolchainVersion" : "6.2.4 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)",
+      "name" : "RxSwift"
+    },
+    {
+      "hash" : "cd1d2ee8aa56bcdd167ef71b35b742f89ddaf167169e45e5d27357760c88c01e",
+      "linking" : "dynamic",
+      "swiftToolchainVersion" : "6.2.4 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)",
+      "name" : "RxTest"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "commitish" : "5.7.1",
+  "iOS" : [
+    {
+      "swiftToolchainVersion" : "6.2.4 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)",
+      "name" : "SnapKit",
+      "linking" : "dynamic",
+      "hash" : "b062fbf65a93653260665fbdd8a6fc9411af9fd9ebda1d2ee60c41f6e363f7bb"
+    }
+  ]
+}

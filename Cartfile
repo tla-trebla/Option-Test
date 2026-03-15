@@ -1,0 +1,4 @@
+github "ReactiveX/RxSwift" "6.10.0"
+github "Alamofire/Alamofire"
+github "SnapKit/SnapKit" ~> 5.6
+github "onevcat/Kingfisher" ~> 7.0

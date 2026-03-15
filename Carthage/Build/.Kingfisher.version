@@ -1,0 +1,11 @@
+{
+  "commitish" : "7.12.0",
+  "iOS" : [
+    {
+      "name" : "Kingfisher",
+      "linking" : "dynamic",
+      "hash" : "0e178d9a743926a536ee1f2417904ed184578febfefedaa7f533572969cfe430",
+      "swiftToolchainVersion" : "6.2.4 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)"
+    }
+  ]
+}

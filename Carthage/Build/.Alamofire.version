@@ -1,0 +1,11 @@
+{
+  "commitish" : "5.11.1",
+  "iOS" : [
+    {
+      "swiftToolchainVersion" : "6.2.4 (swiftlang-6.2.4.1.4 clang-1700.6.4.2)",
+      "hash" : "fb93cb2fa1b4a0fa02c0e984b3cf48d2c45fa2eddae5068a90e81553dbc0043c",
+      "linking" : "dynamic",
+      "name" : "Alamofire"
+    }
+  ]
+}
